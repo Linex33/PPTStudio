@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+output/
+runtime/python/
+data/config.json
+data/logs/
+data/templates/*
+!data/templates/README.md
+
